@@ -101,10 +101,12 @@
             border: 1px solid gray;
             border-radius: 5px;
             box-shadow: 2px 2px 2px black;
+            padding: 6px 20px;
         }
 
         button {
             color: white;
+            transition: 400ms;
         }
 
         ::placeholder {
@@ -120,32 +122,24 @@
             appearance: none;
         }
 
-        input[type="number"] {
-            font-size: 10px;
-            padding-left: 10px;
+        input {
+            font-size: inherit;
             color: black;
             letter-spacing: 1px;
-            padding: 6px;
-        }
-
-        input[type="number"]:focus {
-            font-size: 20px;
-            padding: 0;
-            padding-left: 10px;
         }
 
         /* powiększanie pól podczas aktywności */
         input:focus,
         textarea:focus {
-            transform: scale(1.2);
-            outline: none;
+            transform: scale(1.07);
+            box-shadow: 2px 2px 1px whitesmoke;
         }
 
         button:hover {
             background: #FFFFFF;
             background: linear-gradient(150deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 7%, rgba(255, 0, 0, 1) 86%, rgba(255, 255, 255, 1) 93%, rgba(255, 255, 255, 1) 100%);
             padding: 10px 0;
-            transform: scale(1.2);
+            transform: scale(1.07);
             color: black;
         }
 
@@ -167,7 +161,7 @@
     <h1>Din Express</h1>
     <div class="logo clearfix">
         <p>del av </p>
-        <img src="https://elvebyentaxi.no/my_content/uploads/2018/08/cropped-elvebyen_taxi_03223_enlinje_4fsmall.png">
+        <img src="https://elvebyentaxi.no/wp-content/uploads/2026/10/elvebyen-taxi-logo.png">
     </div>
     <div class="main clearfix">
         <form action="https://formspree.io/f/mnpdzlry" method="post">
@@ -184,6 +178,8 @@
             width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
             referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
+
+
 </body>
 
 </html>
